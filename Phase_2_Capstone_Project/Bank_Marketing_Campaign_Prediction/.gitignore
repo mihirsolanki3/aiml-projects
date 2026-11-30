@@ -1,0 +1,23 @@
+# CSV files are ignored by default. Keep the reproducibility dataset and inference sample.
+*.csv
+data/*.csv
+!data/sample_inference_input.csv
+!data/bank-full.csv
+*.zip
+*.tar.gz
+*.parquet
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
